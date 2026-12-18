@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-17T22:08:09Z",
+  "generated_utc": "2026-12-18T13:08:45Z",
   "generator_cluster": "daint",
   "reframe_version": "4.11.0",
-  "cscs_reframe_tests_commit": "e6483c628802811fb784f3f97c830261d7538b11",
+  "cscs_reframe_tests_commit": "a8378eae69c9034e103c969711a75028a163fa29",
   "alps_uenv_commit": "60229d09e4dc42dab6a57f057445b06a1b2620a9",
   "systems": ["daint","eiger","santis","clariden","starlex","pilatus"],
   "matrix_targets": "daint-prod:daint:production,daint-maint:daint:maintenance,eiger-prod:eiger:production,eiger-maint:eiger:maintenance,santis-prod:santis:production,santis-maint:santis:maintenance,clariden-prod:clariden:production,clariden-maint:clariden:maintenance,starlex-prod:starlex:production,starlex-maint:starlex:maintenance,pilatus-prod:pilatus:production,pilatus-maint:pilatus:maintenance"
