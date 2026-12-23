@@ -1,6 +1,6 @@
 ## Test Coverage Matrix
 
-- Generated: `2026-12-22 23:08:24 +0100`
+- Generated: `2026-12-23 23:09:55 +0100`
 
 ### apps/ascent
 
@@ -263,6 +263,7 @@
 | [ritom-mount-remoteports](../checks/system/integration/alps.py) | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | [ritom-mount-spread_reads](../checks/system/integration/alps.py) | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | [ritom-mount-spread_writes](../checks/system/integration/alps.py) | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| [scaling-governor](../checks/system/integration/alps.py) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | [scratch-path-check-capstor](../checks/system/integration/alps.py) | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | [scratch-path-check-iopsstor](../checks/system/integration/alps.py) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | [scratch-path-check-ritom](../checks/system/integration/alps.py) | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |
@@ -343,5 +344,5 @@
 
 | Metric | daint-prod | daint-maint | eiger-prod | eiger-maint | santis-prod | santis-maint | clariden-prod | clariden-maint | starlex-prod | starlex-maint | pilatus-prod | pilatus-maint |
 |--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
-| TOTAL (visible grouped rows) | 156 | 175 | 87 | 89 | 125 | 135 | 129 | 137 | 79 | 98 | 29 | 31 |
-| TOTAL (raw ReFrame-selected tests) | 211 | 246 | 97 | 99 | 165 | 190 | 169 | 192 | 134 | 169 | 39 | 41 |
+| TOTAL (visible grouped rows) | 157 | 176 | 88 | 90 | 126 | 136 | 130 | 138 | 79 | 98 | 29 | 31 |
+| TOTAL (raw ReFrame-selected tests) | 212 | 247 | 98 | 100 | 166 | 191 | 170 | 193 | 134 | 169 | 39 | 41 |

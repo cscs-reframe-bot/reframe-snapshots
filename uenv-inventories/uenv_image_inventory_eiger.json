@@ -430,6 +430,17 @@
       "version": "6.2"
     },
     {
+      "date": "2026-12-23 17:18:28",
+      "digest": "a14beebe8f0326427219f9a39f1e283d214530b2355bb7337b3695993356f717",
+      "id": "a14beebe8f032642",
+      "name": "paraview",
+      "size": 2631066190,
+      "system": "eiger",
+      "tag": "v2",
+      "uarch": "zen2",
+      "version": "6.2"
+    },
+    {
       "date": "2024-11-27 17:02:30",
       "digest": "0b6ab5fc4907bb38835e7af5fe9f8ac4f12d0d2670518c3f9811e52733f924c1",
       "id": "0b6ab5fc4907bb38",

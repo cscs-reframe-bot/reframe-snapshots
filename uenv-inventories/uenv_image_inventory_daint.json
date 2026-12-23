@@ -540,6 +540,17 @@
       "version": "6.2"
     },
     {
+      "date": "2026-12-23 17:17:11",
+      "digest": "3d434c7b411735283a82cd46ae7eec040525e9d49a2101bc14ddd07fee06c41a",
+      "id": "3d434c7b41173528",
+      "name": "paraview",
+      "size": 8535040590,
+      "system": "daint",
+      "tag": "v2",
+      "uarch": "gh200",
+      "version": "6.2"
+    },
+    {
       "date": "2026-07-09 13:40:32",
       "digest": "e8bc614187bd742a7c8ea5549d60bcbbe7d40773a43be61330020928b172c6e4",
       "id": "e8bc614187bd742a",
