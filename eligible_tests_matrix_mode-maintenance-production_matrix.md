@@ -1,6 +1,6 @@
 ## Test Coverage Matrix
 
-- Generated: `2026-12-23 23:09:55 +0100`
+- Generated: `2026-12-24 23:08:53 +0100`
 
 ### apps/ascent
 

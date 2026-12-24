@@ -23,6 +23,17 @@
       "version": "0.9.5"
     },
     {
+      "date": "2026-12-24 11:49:45",
+      "digest": "cd3f5b9d145057e3a99390ebd85d6c2aa345fd3bb53f2245feb98816e6bc9692",
+      "id": "cd3f5b9d145057e3",
+      "name": "ascent",
+      "size": 5912539726,
+      "system": "daint",
+      "tag": "v2",
+      "uarch": "gh200",
+      "version": "0.9.5"
+    },
+    {
       "date": "2024-08-23 18:47:40",
       "digest": "da4ab57f6c032fd8a60bf0928b2896a077386f8bef9a8216aee1d742e6fea47e",
       "id": "da4ab57f6c032fd8",
