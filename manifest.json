@@ -1,9 +1,10 @@
 {
-  "generated_utc": "2026-12-24T22:08:53Z",
+  "generated_utc": "2026-12-26T10:54:55Z",
   "generator_cluster": "daint",
   "reframe_version": "4.11.0",
-  "cscs_reframe_tests_commit": "b4194952d65e0811884f40016bd929f9f8a50270",
+  "cscs_reframe_tests_commit": "15ab8ef6d00305bf223d03f9c1d6a5e76f1dd592",
   "alps_uenv_commit": "f9a764629f4ab4d099d8e4f825628050805cf05c",
-  "systems": ["daint","eiger","santis","clariden","starlex","pilatus"],
-  "matrix_targets": "daint-prod:daint:production,daint-maint:daint:maintenance,eiger-prod:eiger:production,eiger-maint:eiger:maintenance,santis-prod:santis:production,santis-maint:santis:maintenance,clariden-prod:clariden:production,clariden-maint:clariden:maintenance,starlex-prod:starlex:production,starlex-maint:starlex:maintenance,pilatus-prod:pilatus:production,pilatus-maint:pilatus:maintenance"
+  "systems": ["daint","eiger","santis","clariden","starlex","pilatus","turnen","pfaffen","beverin","bristen","linard","balfrin","tasna","lys"],
+  "matrix_targets": "daint-prod:daint:production,daint-maint:daint:maintenance,eiger-prod:eiger:production,eiger-maint:eiger:maintenance,santis-prod:santis:production,santis-maint:santis:maintenance,clariden-prod:clariden:production,clariden-maint:clariden:maintenance,starlex-prod:starlex:production,starlex-maint:starlex:maintenance,pilatus-prod:pilatus:production,pilatus-maint:pilatus:maintenance,turnen-prod:turnen:production,turnen-maint:turnen:maintenance,pfaffen-prod:pfaffen:production,pfaffen-maint:pfaffen:maintenance,beverin-prod:beverin:production,beverin-maint:beverin:maintenance,bristen-prod:bristen:production,bristen-maint:bristen:maintenance,linard-prod:linard:production,linard-maint:linard:maintenance,balfrin-prod:balfrin:production,balfrin-maint:balfrin:maintenance,tasna-prod:tasna:production,tasna-maint:tasna:maintenance,lys-prod:lys:production,lys-maint:lys:maintenance",
+  "results_targets": ["daint-prod","daint-maint","eiger-prod","eiger-maint","santis-prod","santis-maint","clariden-prod","starlex-prod","pilatus-prod","turnen-prod","beverin-prod"]
 }
